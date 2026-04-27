@@ -3,7 +3,7 @@ layout: spec
 latex: true
 ---
 
-# Lab 5: Oracles and Deutsch-Jozsa
+<!-- # Lab 5: Oracles and Deutsch-Jozsa -->
 
 Submit to Autograder by 11:55 pm Thu 2/19
 
